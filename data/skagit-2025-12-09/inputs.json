@@ -1,0 +1,58 @@
+{
+  "grid": {
+    "crs": "EPSG:32610",
+    "transform": [
+      10.0,
+      0.0,
+      533190.0,
+      0.0,
+      -10.0,
+      5381590.0
+    ],
+    "shape": [
+      3406,
+      6326
+    ],
+    "pixel_m": 10
+  },
+  "sentinel1_rtc": [
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251023T020138_20251023T020203_004683_009410_rtc",
+      "date": "20251023",
+      "fetched": "2026-12-11T01:32+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251023T020138_20251023T020203_004683_009410_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251104T020138_20251104T020203_004858_00999A_rtc",
+      "date": "20251104",
+      "fetched": "2026-12-11T01:33+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251104T020138_20251104T020203_004858_00999A_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251116T020138_20251116T020203_005033_009F74_rtc",
+      "date": "20251116",
+      "fetched": "2026-12-11T01:33+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251116T020138_20251116T020203_005033_009F74_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251128T020137_20251128T020202_005208_00A555_rtc",
+      "date": "20251128",
+      "fetched": "2026-12-11T01:33+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251128T020137_20251128T020202_005208_00A555_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251210T020137_20251210T020202_005383_00AB59_rtc",
+      "date": "20251210",
+      "fetched": "2026-12-11T01:34+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251210T020137_20251210T020202_005383_00AB59_rtc"
+    }
+  ],
+  "hand": {
+    "url": "https://glo-30-hand.s3.amazonaws.com/",
+    "fetched": "2026-12-11T01:34+00:00"
+  },
+  "jrc_occurrence": {
+    "url": "https://ai4edataeuwest.blob.core.windows.net/jrcglobalwater/occurrence/occurrence_130W_50Nv1_3_2020cog.tif",
+    "fetched": "2026-12-11T01:34+00:00"
+  }
+}

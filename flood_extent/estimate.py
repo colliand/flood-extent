@@ -7,7 +7,7 @@ towns scatter some energy back. Floodwater is a pixel that is
     AND much darker than normal       at least 3 dB below the median of the pre-flood dates
     AND not permanent water           not dark on ANY pre-flood date (calm days), and JRC occurrence < 50%
     AND near a stream                 HAND < 10 m: dark hillsides facing away from the radar are shadow, not water
-    AND inside the county
+    AND inside the county, where every pass has data
 
 Patches under 0.5 ha (50 px) are dropped as speckle. The water threshold is the judgement call that matters most, so
 the estimate is repeated at −19 and −17 dB and the range reported; each other setting is also moved one step on its own
@@ -46,12 +46,12 @@ class Scene:
     """The cached inputs plus the fixed masks, ready to classify with any settings."""
 
     def __init__(self, e: Event):
-        vv, self.hand, occ, self.grid, self.crs = cached(e)
+        vv, self.hand, occ, self.grid, self.crs, valid = cached(e)
         pre = np.stack([vv[d] for d in e.pre])
         self.normal, self.post = np.median(pre, axis=0), vv[e.post]
         self.pre_min, self.occ = pre.min(axis=0), occ
         g = county(e).to_crs(self.crs).geometry.iloc[0]
-        self.inside = features.geometry_mask([g], out_shape=self.post.shape, transform=self.grid, invert=True)
+        self.inside = features.geometry_mask([g], out_shape=self.post.shape, transform=self.grid, invert=True) & valid
 
     def flood(self, water_db=WATER_DB, change_db=CHANGE_DB, hand_max_m=HAND_MAX_M, min_patch_px=MIN_PATCH) -> np.ndarray:
         perm = (self.pre_min < water_db) | (self.occ >= PERM_JRC)

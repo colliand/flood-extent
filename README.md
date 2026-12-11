@@ -7,6 +7,11 @@ event (`events/<id>.json`). Built for [whatcom.land](https://whatcom.land/floods
 - `nooksack-2021-11`: the Nooksack River flood of 16 November 2021, Whatcom County, Washington
   ([methods/nooksack-2021-11.md](methods/nooksack-2021-11.md); note:
   [notes.colliand.com](https://notes.colliand.com/nooksack-flood-2021/)).
+- December 2025, under study (no methods note yet): `skagit-2025-12` and `nooksack-2025-12` (Sentinel-1C, 16 Dec 17:53
+  PST, track 64, beside a NISAR pass 22 h earlier), `skagit-2025-12-09` (rising, track 137) and `skagit-2025-12-14`
+  (after the peak, track 115, western part of the box only). At the default −18 dB these find little (0 to 600 acres);
+  the darkened fields sat at about −14 dB VV, so the darkness test is the setting that decides this event. Comparison
+  with NISAR and with NASA's OPERA DSWx-S1 is in a separate study, not here yet.
 
 Floods come with cloud, and radar sees through cloud. Calm open water reflects the radar pulse away from the satellite
 like a mirror, so it looks dark; fields, forest and towns scatter some of it back. A field that was bright on every pass
@@ -20,7 +25,7 @@ before the flood and is dark on the flood pass has most likely gone under water.
 **Method** (`flood_extent/estimate.py`): Sentinel-1 RTC (terrain-corrected backscatter, VV, 10 m) from one orbit track,
 5 × 5 median filter for speckle. "Normal" is the median of the pre-flood passes. Floodwater = VV < −18 dB on the flood
 pass AND at least 3 dB darker than normal AND not permanent water (dark on any pre-flood pass, or JRC occurrence ≥ 50%)
-AND less than 10 m above the nearest stream (HAND), inside the county; patches under 0.5 ha dropped. The estimate is
+AND less than 10 m above the nearest stream (HAND), inside the county where every pass has data; patches under 0.5 ha dropped. The estimate is
 repeated at −19 and −17 dB for a range, and each other setting is moved one step on its own (`sensitivity_acres` in
 `summary.json`).
 

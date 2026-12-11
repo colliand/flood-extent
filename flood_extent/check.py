@@ -48,6 +48,8 @@ def fema_zones(e: Event) -> gpd.GeoDataFrame:
                 or len(feats) == 200):
             break
         offset += len(feats)
+    if not frames:  # e.g. Skagit County, Dec 2026: no effective digital zones (NFHL) in the box
+        return gpd.GeoDataFrame({"cls": []}, geometry=[], crs=4326)
     z = pd.concat(frames, ignore_index=True)
     z["cls"] = [next((k for k, t in ZONES if t(a, b)), None) for a, b in zip(z.FLD_ZONE, z.ZONE_SUBTY)]
     z = z[z.cls.notna()]
@@ -62,7 +64,8 @@ def run(e: Event) -> None:
     s = Scene(e)
     flood = np.load(e.cache / "flood.npy")
     zones = fema_zones(e)
-    zones.to_file(e.data / "fema_zones.geojson", driver="GeoJSON", COORDINATE_PRECISION=6)
+    if len(zones):
+        zones.to_file(e.data / "fema_zones.geojson", driver="GeoJSON", COORDINATE_PRECISION=6)
     zu = zones.to_crs(s.crs)
     share = {}
     for cls, g in zip(zu.cls, zu.geometry):
@@ -73,7 +76,9 @@ def run(e: Event) -> None:
         p = gpd.GeoSeries([shapely.Point(lon, lat)], crs=4326).to_crs(s.crs).iloc[0]
         m = features.geometry_mask([p.buffer(2000)], out_shape=flood.shape, transform=s.grid, invert=True)
         towns[name] = round(100 * float((flood & m).sum()) / float(m.sum()), 1)
-    out = {"share_in_fema_zones_pct": share, "share_in_any_studied_zone_pct": round(sum(share.values()), 1),
+    out = {"share_in_fema_zones_pct": share,
+           "share_in_any_studied_zone_pct": round(sum(share.values()), 1) if len(zones) else None,
+           "fema_zones_in_box": len(zones) > 0,
            "open_water_within_2km_of_town_pct": towns,
            "towns": e.towns,
            "fema": {"source": "FEMA National Flood Hazard Layer (effective), layer 28", "url": NFHL.rsplit("/", 1)[0]}}

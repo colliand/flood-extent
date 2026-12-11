@@ -1,0 +1,65 @@
+{
+  "id": "skagit-2025-12-14",
+  "name": "Skagit River flood, December 2025, after the peak (Skagit County, Washington; western half only)",
+  "bbox": [
+    -122.55,
+    48.28,
+    -121.7,
+    48.58
+  ],
+  "track": 115,
+  "pre": [
+    "20251015",
+    "20251027",
+    "20251108",
+    "20251120",
+    "20251202"
+  ],
+  "post": "20251214",
+  "moment": "2025-12-14T14:13Z (Dec 14, 06:13 PST), Sentinel-1A, about 54 h after the peak near Mount Vernon; this track covers only part of the box",
+  "county": {
+    "state": "53",
+    "name": "Skagit",
+    "dfirm": "53057"
+  },
+  "towns": {
+    "Mount Vernon": [
+      -122.334,
+      48.421
+    ],
+    "Burlington": [
+      -122.326,
+      48.476
+    ],
+    "Sedro-Woolley": [
+      -122.236,
+      48.504
+    ],
+    "La Conner": [
+      -122.496,
+      48.392
+    ],
+    "Conway": [
+      -122.345,
+      48.341
+    ],
+    "Lyman": [
+      -122.06,
+      48.525
+    ],
+    "Hamilton": [
+      -121.987,
+      48.523
+    ],
+    "Concrete": [
+      -121.746,
+      48.539
+    ]
+  },
+  "zoom": [
+    -122.45,
+    48.33,
+    -122.2,
+    48.52
+  ]
+}

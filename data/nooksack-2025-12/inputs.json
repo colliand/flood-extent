@@ -1,0 +1,100 @@
+{
+  "grid": {
+    "crs": "EPSG:32610",
+    "transform": [
+      10.0,
+      0.0,
+      518280.0,
+      0.0,
+      -10.0,
+      5428360.0
+    ],
+    "shape": [
+      3422,
+      4426
+    ],
+    "pixel_m": 10
+  },
+  "sentinel1_rtc": [
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251030T015341_20251030T015406_004785_00972A_rtc",
+      "date": "20251030",
+      "fetched": "2026-12-11T01:24+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251030T015341_20251030T015406_004785_00972A_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251030T015316_20251030T015341_004785_00972A_rtc",
+      "date": "20251030",
+      "fetched": "2026-12-11T01:24+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251030T015316_20251030T015341_004785_00972A_rtc"
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251105T015429_20251105T015456_061736_07B725_rtc",
+      "date": "20251105",
+      "fetched": "2026-12-11T01:26+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20251105T015429_20251105T015456_061736_07B725_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251111T015340_20251111T015405_004960_009CFD_rtc",
+      "date": "20251111",
+      "fetched": "2026-12-11T01:26+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251111T015340_20251111T015405_004960_009CFD_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251111T015315_20251111T015340_004960_009CFD_rtc",
+      "date": "20251111",
+      "fetched": "2026-12-11T01:26+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251111T015315_20251111T015340_004960_009CFD_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251123T015340_20251123T015405_005135_00A2E0_rtc",
+      "date": "20251123",
+      "fetched": "2026-12-11T01:27+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251123T015340_20251123T015405_005135_00A2E0_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251123T015315_20251123T015340_005135_00A2E0_rtc",
+      "date": "20251123",
+      "fetched": "2026-12-11T01:27+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251123T015315_20251123T015340_005135_00A2E0_rtc"
+    },
+    {
+      "id": "S1A_IW_GRDH_1SDV_20251129T015428_20251129T015454_062086_07C4C3_rtc",
+      "date": "20251129",
+      "fetched": "2026-12-11T01:27+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1A_IW_GRDH_1SDV_20251129T015428_20251129T015454_062086_07C4C3_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251205T015339_20251205T015404_005310_00A8C8_rtc",
+      "date": "20251205",
+      "fetched": "2026-12-11T01:28+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251205T015339_20251205T015404_005310_00A8C8_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251205T015314_20251205T015339_005310_00A8C8_rtc",
+      "date": "20251205",
+      "fetched": "2026-12-11T01:28+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251205T015314_20251205T015339_005310_00A8C8_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251217T015339_20251217T015404_005485_00AECC_rtc",
+      "date": "20251217",
+      "fetched": "2026-12-11T01:29+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251217T015339_20251217T015404_005485_00AECC_rtc"
+    },
+    {
+      "id": "S1C_IW_GRDH_1SDV_20251217T015314_20251217T015339_005485_00AECC_rtc",
+      "date": "20251217",
+      "fetched": "2026-12-11T01:29+00:00",
+      "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-1-rtc/items/S1C_IW_GRDH_1SDV_20251217T015314_20251217T015339_005485_00AECC_rtc"
+    }
+  ],
+  "hand": {
+    "url": "https://glo-30-hand.s3.amazonaws.com/",
+    "fetched": "2026-12-11T01:29+00:00"
+  },
+  "jrc_occurrence": {
+    "url": "https://ai4edataeuwest.blob.core.windows.net/jrcglobalwater/occurrence/occurrence_130W_50Nv1_3_2020cog.tif",
+    "fetched": "2026-12-11T01:29+00:00"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "share_in_fema_zones_pct": {},
+  "share_in_any_studied_zone_pct": null,
+  "fema_zones_in_box": false,
+  "open_water_within_2km_of_town_pct": {
+    "Mount Vernon": 0.0,
+    "Burlington": 0.1,
+    "Sedro-Woolley": 0.1,
+    "La Conner": 0.0,
+    "Conway": 0.0,
+    "Lyman": 0.1,
+    "Hamilton": 0.0,
+    "Concrete": 0.0
+  },
+  "towns": {
+    "Mount Vernon": [
+      -122.334,
+      48.421
+    ],
+    "Burlington": [
+      -122.326,
+      48.476
+    ],
+    "Sedro-Woolley": [
+      -122.236,
+      48.504
+    ],
+    "La Conner": [
+      -122.496,
+      48.392
+    ],
+    "Conway": [
+      -122.345,
+      48.341
+    ],
+    "Lyman": [
+      -122.06,
+      48.525
+    ],
+    "Hamilton": [
+      -121.987,
+      48.523
+    ],
+    "Concrete": [
+      -121.746,
+      48.539
+    ]
+  },
+  "fema": {
+    "source": "FEMA National Flood Hazard Layer (effective), layer 28",
+    "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28"
+  }
+}

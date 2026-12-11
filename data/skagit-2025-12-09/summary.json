@@ -1,0 +1,60 @@
+{
+  "event": "Skagit River flood, December 2025, rising (Skagit County, Washington)",
+  "moment": "2025-12-10T02:01Z (Dec 9, 18:01 PST), Sentinel-1C, on the rise, about 54 h before the peak near Mount Vernon",
+  "acres": 400.0,
+  "acres_range": [
+    300.0,
+    500.0
+  ],
+  "km2": 1.7,
+  "steps_acres": {
+    "dark on the flood date": 29702,
+    "and 3 dB darker than normal": 1690,
+    "and not permanent water": 576,
+    "and less than 10 m above a stream": 557,
+    "and in patches of 0.5 ha or more": 422
+  },
+  "sensitivity_acres": {
+    "water_db": {
+      "-19.0": 300.0,
+      "-17.0": 500.0
+    },
+    "change_db": {
+      "-2.0": 400.0,
+      "-4.0": 400.0
+    },
+    "hand_max_m": {
+      "5.0": 400.0,
+      "15.0": 400.0
+    },
+    "min_patch_px": {
+      "10": 500.0,
+      "200": 300.0
+    }
+  },
+  "method": {
+    "water_db": -18.0,
+    "change_db": -3.0,
+    "hand_max_m": 10.0,
+    "min_patch_ha": 0.5,
+    "permanent_water": "dark on any pre-flood date, or JRC occurrence >= 50%",
+    "speckle": "5x5 median",
+    "pre_dates": [
+      "20251023",
+      "20251104",
+      "20251116",
+      "20251128"
+    ],
+    "post_date": "20251210",
+    "track": 137,
+    "range_water_db": [
+      -19.0,
+      -17.0
+    ]
+  },
+  "caveats": [
+    "Open water only: water among buildings and under trees is missed by radar.",
+    "One moment: water had drained from some places and was still rising in others.",
+    "Not FEMA's or the county's map, and not for decisions about a property."
+  ]
+}

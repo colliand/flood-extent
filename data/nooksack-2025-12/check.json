@@ -1,0 +1,42 @@
+{
+  "share_in_fema_zones_pct": {
+    "floodway": 0.0,
+    "coastal": 0.0,
+    "high": 0.0,
+    "moderate": 0.0
+  },
+  "share_in_any_studied_zone_pct": 0.0,
+  "open_water_within_2km_of_town_pct": {
+    "Everson": 0.0,
+    "Nooksack": 0.0,
+    "Sumas": 0.0,
+    "Lynden": 0.0,
+    "Ferndale": 0.0
+  },
+  "towns": {
+    "Everson": [
+      -122.343,
+      48.92
+    ],
+    "Nooksack": [
+      -122.322,
+      48.928
+    ],
+    "Sumas": [
+      -122.265,
+      48.999
+    ],
+    "Lynden": [
+      -122.452,
+      48.946
+    ],
+    "Ferndale": [
+      -122.592,
+      48.847
+    ]
+  },
+  "fema": {
+    "source": "FEMA National Flood Hazard Layer (effective), layer 28",
+    "url": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28"
+  }
+}
