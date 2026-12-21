@@ -1,3 +1,10 @@
+---
+status: active
+purpose: "Open floodwater from Sentinel-1 radar by change detection, checked against FEMA zones."
+next: "Radar water map for the February 2020 flood."
+status_updated: 2026-12-21
+---
+
 # flood-extent
 
 Open floodwater from Sentinel-1 radar, by change detection, checked against FEMA flood zones. One config file per
